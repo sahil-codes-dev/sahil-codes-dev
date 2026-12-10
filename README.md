@@ -29,7 +29,7 @@ I'm a student interested in programming, software development, and technology. I
 - LinkedIn: www.linkedin.com/in/
 sahil-kamat-7651383a2
 
-- GitHub: https://github.com/sahil-codes
+- GitHub: https://github.com/sahil-codes-dev
 
 Thanks for visiting my profile!
 
